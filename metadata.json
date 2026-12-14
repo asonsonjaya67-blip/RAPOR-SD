@@ -1,0 +1,6 @@
+{
+  "name": "Rapor Digital SD",
+  "description": "Aplikasi Rapor Digital Sekolah Dasar Kurikulum Merdeka – Ason Sonjaya",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
